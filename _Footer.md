@@ -1,0 +1,1 @@
+Is FastIndex useful to you? Consider sponsoring development!
