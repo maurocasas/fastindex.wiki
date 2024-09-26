@@ -1,5 +1,3 @@
-# Introduction
-
 FastIndex is a search engine indexation tool for marketers, it's completely open-source and free to use, you can self-host it anywhere.
 
 It's a great alternative to [TagParrot](https://tagparrot.com/?via=fi), [Indexed.pro](https://indexed.pro/), [IndexWhale.com](https://indexwhale.com), [URLMonitor.com](https://urlmonitor.com/?via=mauro), [IndexRusher.com](https://indexrusher.com) and many more.
