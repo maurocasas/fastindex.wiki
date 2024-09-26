@@ -38,4 +38,4 @@ just gets the job done.
 FastIndex was born and developed out of scratching my own itch, and it will continue to be this way as I'm constantly
 pushing my curiousity on SEO and digital marketing.
 
-Follow me on X [@maurohouseless)(https://x.com/maurohouseless)
+Follow me on X [@maurohouseless](https://x.com/maurohouseless)
